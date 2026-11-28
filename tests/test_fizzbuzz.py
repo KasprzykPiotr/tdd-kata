@@ -4,3 +4,5 @@ def test_returns_number_as_text():
     assert fizzbuzz(1) == "1"
 def test_returns__another_number_as_text():
     assert fizzbuzz(2) == "2"
+def test_returns_fizz_for_multiple_of_3 ():
+    assert fizzbuzz(3) == "Fizz"
