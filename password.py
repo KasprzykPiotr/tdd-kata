@@ -13,7 +13,7 @@ def validate_password(password):
         errors.append("no uppercase letter")
 
     if not any(not char.isalnum() for char in password):
-        errors.append("no special char")
+        errors.append("no special character")
 
     return errors
 
